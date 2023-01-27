@@ -5,7 +5,7 @@ Main Goals
 - Other work packages (3 - differentiation of fuel types& 4 - feedback loop of reactive behaviour) actions ; show that we make a start or that the full project would be a logical follow-up to tackle those question.
 
 Side goal
-Create content/ collateral to show benefits of organising a Ketenproject, instead of smaller, single-purpose projects. 
+- Create content/ collateral to show benefits of organising a Ketenproject, instead of smaller, single-purpose projects. 
 
 
 <html>
@@ -16,7 +16,7 @@ Create content/ collateral to show benefits of organising a Ketenproject, instea
 -- | -- | -- | -- | -- | -- | --
 Define 'exemplary case study' (grid section of TenneT, HV/MV station, grid section of Liander, relevant end users) ​ | X​ | ​ | ​ | ​ | ​ | ​
 Setup sharing of code and data & scrumboard | X |  |  |  |  |
-Prepare data ​Grid topology & connectivity​Historical loads​ | X​ | X​ | ​ | ​ | ​ | ​
+Prepare data ​Grid topology & connectivity​ & Historical loads​ | X​ | X​ | ​ | ​ | ​ | ​
 Define Data Sharing requirements​ | ​ | X​ | X​ | ​ | ​ | ​
 Analyse market party business case​ | ​ | ​ | X​ | ​ | X​ | ​
 Compare improvements by T-prognoses customers and/or perfect T-prognoses customers​ | ​ | ​ | ​ | X​ | ​ | ​
