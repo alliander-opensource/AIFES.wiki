@@ -7,7 +7,7 @@ Main Goals
 Side goal
 - Create content/ collateral to show benefits of organising a Ketenproject, instead of smaller, single-purpose projects. 
 
-Workpackages are defined as milestones: [here](https://github.com/alliander-opensource/AIFES/milestones).
+Workpackages are defined as milestones: [here](https://github.com/alliander-opensource/AIFES/milestones?direction=asc&sort=due_date&state=open).
 
 <html>
 <body>
