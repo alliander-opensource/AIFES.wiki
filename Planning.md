@@ -13,3 +13,6 @@ This page gives an overview of the planning & size of the milestones.
 | Deployability & POC results                                                                    	|       	|       	|      	|      	| 👩‍💻/📃 	| 📃   	|     	|                                 	|                      	|
 | Outlook reactive power forecast                                                                	|       	|       	|      	| 📃    	|      	|     	|     	| TenneT, Alliander               	|                      	|
 | Proposal full project                                                                          	|       	|       	| 📃    	| 📃    	| 📃    	| 📃   	| 📃   	| Alliander, Sia Partners, CWI    	|                      	|
+
+👩‍💻  = Mainly coding
+📃 = Mainly text reading and writing
