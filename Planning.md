@@ -1,6 +1,5 @@
 Milestones are defined Main Goals [here](https://github.com/alliander-opensource/AIFES/milestones?direction=asc&sort=due_date&state=open).
 This page gives an overview of the planning & size of the milestones.
-
 | Milestone                                                                                      	| March 	| April 	| May  	| June 	| July 	| Aug 	| Sep 	| Partners - Doing                	| Partners - Informing 	|
 |------------------------------------------------------------------------------------------------	|-------	|-------	|------	|------	|------	|-----	|-----	|---------------------------------	|----------------------	|
 | Prepare data                                                                                   	| 👩‍💻    	|       	|      	|      	|      	|     	|     	| Alliander, TenneT, Sia-partners 	|                      	|
