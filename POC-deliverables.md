@@ -30,11 +30,11 @@ De POC wordt op onderstaande aspecten beoordeeld. Bij sommige elementen ligt de 
 ***
 
 ![image](https://github.com/alliander-opensource/AIFES/assets/18208480/1adca6fc-77bc-4d94-90d1-78f4b33b7206)
+TODO:
+- Juni/Juli: Herevalueer doelen full project, inclusief welke partners nodig zijn om deze te behalen.
+- Definieer en koppel concrete issues & milestones
 
 ***
 
 ![image](https://github.com/alliander-opensource/AIFES/assets/18208480/fb8cd946-0ca9-4c74-9b12-f0de23802047)
 
-
-Andere todo's:
-- Re-evaluate full project goals, including which partners are required.
