@@ -12,8 +12,11 @@
 * In hoeverre is de gebruikte AI cruciaal voor de oplossing (20%)
   - [Verwerk in het schrijven van het full project proposal](https://github.com/alliander-opensource/AIFES/issues/42)
 * In hoeverre helpt de AI-doorbraak de state-of-the-art in het domein vooruit (20%)
-  - [Innovative AI application](https://github.com/alliander-opensource/AIFES/milestone/12)
+  - [Kwaliteit state-of-the-art](https://github.com/alliander-opensource/AIFES/milestone/11)
+  - [Verbetering door innovatieve AI toepassing](https://github.com/alliander-opensource/AIFES/milestone/12)
 * De kwaliteit, omvang en documentatie van de code en de omvang en representativiteit van de datasets (20%)
+  - [Prepare datasets](https://github.com/alliander-opensource/AIFES/milestone/1)
+  - [Deployability POC results](https://github.com/alliander-opensource/AIFES/milestone/14)
 
 ## POC demonstrator description:
 * TLR level 3-4 en voor het ketenproject op level 5-6
