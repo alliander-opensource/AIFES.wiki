@@ -3,7 +3,7 @@
 
 Eindoordeel: 60% POC demonstrator, 40% Full project proposal
 
-De POC wordt op onderstaande aspecten beoordeeld. Bij sommige elementen ligt de nadruk 'schrijven & desk research', andere meer op 'data science'. Logische kandidaten om mee te beginnen zijn: ~5.1~, 2.1, 4.1, 4.2, 4.3
+De POC wordt op onderstaande aspecten beoordeeld. Bij sommige elementen ligt de nadruk 'schrijven & desk research', andere meer op 'data science'. Logische kandidaten om mee te beginnen zijn: ~5.1~, 2.1, 4.1, 4.2
 
 ## Vijf aspecten van de PoC demonstrator
 1. Kwaliteit van het business model (20%)
