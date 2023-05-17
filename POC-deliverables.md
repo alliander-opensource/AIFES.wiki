@@ -20,7 +20,7 @@ De POC wordt op onderstaande aspecten beoordeeld. Bij sommige elementen ligt de 
   - [Kwaliteit state-of-the-art](https://github.com/alliander-opensource/AIFES/milestone/11)
   - [Verbetering door innovatieve AI toepassing](https://github.com/alliander-opensource/AIFES/milestone/12)
 5. De kwaliteit, omvang en documentatie van de code en de omvang en representativiteit van de datasets (20%)
-  - [Prepare datasets](https://github.com/alliander-opensource/AIFES/milestone/1)
+  - [Prepare datasets](https://github.com/alliander-opensource/AIFES/milestone/2)
   - [Deployability POC results](https://github.com/alliander-opensource/AIFES/milestone/14)
 
 ***
