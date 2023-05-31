@@ -26,7 +26,7 @@ De POC wordt op onderstaande aspecten beoordeeld. Bij sommige elementen ligt de 
   - [Deployability POC results](https://github.com/alliander-opensource/AIFES/milestone/14)
 
 ***
-## PoC demonstrator assessment criteria
+## PoC demonstrator requirements/description
 
 ![image](https://github.com/alliander-opensource/AIFES/assets/18208480/991ada24-3dc2-47e3-a031-b65f4552173f)
 
