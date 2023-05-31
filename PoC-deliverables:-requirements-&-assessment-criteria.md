@@ -10,7 +10,6 @@ De POC wordt op onderstaande aspecten beoordeeld. Bij sommige elementen ligt de 
 **Vijf aspecten van de PoC demonstrator**
 1. Kwaliteit van het business model (20%)
   - [Work out business case societal cost](https://github.com/alliander-opensource/AIFES/issues/41)
-     - https://github.com/alliander-opensource/AIFES/issues/41 
   - [Business model IT/AI company](https://github.com/alliander-opensource/AIFES/milestone/4)
   - [Business case/Benefits for end-users/market parties to provide flexibility](https://github.com/alliander-opensource/AIFES/milestone/10)
 2. In hoeverre is de oplossing representatief is voor het ketenproject (20%)
